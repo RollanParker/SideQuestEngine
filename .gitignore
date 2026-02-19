@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.VC.db
+
+# Build output
+x64/
+Debug/
+Release/
+
+# CMake
+build/
+
+# DLLs
+*.dll
