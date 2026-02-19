@@ -31,11 +31,13 @@ The engine evolves weekly, adding new systems and refactors over time.
 
 ### Day 1 – Engine Bootstrapped
 - Installed SDL2 manually
+  - Choose SDL2 over SDL3 for the stability and documentation
 - Configured Visual Studio linker & includes
 - Built Engine class (Init / Run / Shutdown lifecycle)
 - Implemented event loop
 - Published repository to GitHub
 
-Learned:
+**Learned:**
 - SDL version differences matter
 - Proper project structure from day one prevents a mess later
+- Encapsulated inside Engine for future ease
